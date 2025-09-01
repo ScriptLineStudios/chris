@@ -1,1 +1,1 @@
-**C**hess **r**ating **i**nference **s**ystem
+# **C**hess **r**ating **i**nference **s**ystem
